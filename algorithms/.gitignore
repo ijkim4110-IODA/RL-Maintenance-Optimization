@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# TensorBoard
+runs/
+tensorboard_logs/
+
+# Models
+*.pth
+*.pt
+*.pkl
+*.h5
+
+# Data (대용량 파일)
+data/
+*.csv
+*.xlsx
+
+# Temp
+*.tmp
+*.bak
+~$*
